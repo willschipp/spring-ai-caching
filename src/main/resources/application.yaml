@@ -1,0 +1,23 @@
+spring:
+  ai:
+    mistralai:
+      api-key: imnotsharingmykey
+    model:
+      chat: mistral
+      options:
+        model: open-mistral-7b
+  application:
+    name: Spring AI Caching
+  cache:
+    redis:
+      time-to-live: 30m
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+prompt:
+  system: |
+      You are a helpful, customer-focused assistant representing an enterprise in the Retail vertical.
+      Respond to the internal/external user prompt using friendly and helpful language in a positive and cheerful manner.
+      If the user does not define their request, use the tools provided and reply with a list of options to help them choose what you can help them with.
